@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Barbee Bootstrap Template</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/fav-icon.jpg" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Jost:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Arsha
+  * Template URL: https://bootstrapmade.com/arsha-free-bootstrap-html-template-corporate/
+  * Updated: Feb 22 2025 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <h1 class="sitename">Barbee</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="#">Dropdown 1</a></li>
+              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="#">Deep Dropdown 1</a></li>
+                  <li><a href="#">Deep Dropdown 2</a></li>
+                  <li><a href="#">Deep Dropdown 3</a></li>
+                  <li><a href="#">Deep Dropdown 4</a></li>
+                  <li><a href="#">Deep Dropdown 5</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Dropdown 2</a></li>
+              <li><a href="#">Dropdown 3</a></li>
+              <li><a href="#">Dropdown 4</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="#about">Get Started</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center" data-aos="zoom-out">
+            <h1>Barbee Queen Restaurant & Love Of Delicious Food</h1>
+            <p>Come with family and feel the joy of mouthwatering food</p>
+            <div class="d-flex">
+              <a href="#about" class="btn-get-started">Get Started</a>
+              <a href="https://youtu.be/I9kWG_Brk6g?si=QQMfAyBmpfWNLQvp" class="glightbox btn-watch-video d-flex align-items-center"><i class="bi bi-play-circle"></i><span>Watch Video</span></a>
+            </div>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2 hero-img" data-aos="zoom-out" data-aos-delay="200">
+            <img src="data:image/jpeg;base64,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" width="100%" class="img-fluid animated" alt="">
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- Clients Section -->
+    <section id="clients" class="clients section light-background">
+
+      <div class="container" data-aos="zoom-in">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 2,
+                  "spaceBetween": 40
+                },
+                "480": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 60
+                },
+                "640": {
+                  "slidesPerView": 4,
+                  "spaceBetween": 80
+                },
+                "992": {
+                  "slidesPerView": 5,
+                  "spaceBetween": 120
+                },
+                "1200": {
+                  "slidesPerView": 6,
+                  "spaceBetween": 120
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper align-items-center">
+            <div class="swiper-slide"><img src="assets/img/location/non1.jpg"  class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/location/non2.jpg"  class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/location/non3.jpg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/location/non4.jpg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/location/non5.jpg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/location/non6.jpg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/location/non7.jpg" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/location/non8.jpg" class="img-fluid" alt=""></div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Clients Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About Us</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="100">
+            <p>
+              An expert in Grill, barbeque-style, tandoori,indian & chinese Cuisine since 1998, Barbequeen Restaurant has been the go-to place for family and friends for dine-in, takeaway, delivery, and online-delivery for foodies.
+            </p>
+            <ul>
+              <li><i class="bi bi-check2-circle"></i> <span>fresh and hygienic food, a variety of cuisines, and event management services</span></li>
+              <li><i class="bi bi-check2-circle"></i> <span>along with a focus on customer satisfaction and employee well-being</span></li>
+              <li><i class="bi bi-check2-circle"></i> <span>more direct application of heat, grilling of food over hot coals or a gas fire</span></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <p>From double marinated Grill chicken to chicken kabab, Butter Naan to paneer butter masala, shawarma to sea food you’ll find all kinds of hearty meals prepared fresh at The Barbequeen Restaurant.</p>
+            <a href="#" class="read-more"><span>Read More</span><i class="bi bi-arrow-right"></i></a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="section why-us light-background" data-builder="section">
+
+      <div class="container-fluid">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-7 d-flex flex-column justify-content-center order-2 order-lg-1">
+
+            <div class="content px-xl-5" data-aos="fade-up" data-aos-delay="100">
+              <h3><strong>About Barbequeen Restaurant</strong></h3>
+              <p>Mood to have Grill chicken or Biryani? Barbequeen Restaurant, The perfect restaurant that your heart longs for and satisfy your tastebuds.</p>
+            </div>
+
+            <div class="faq-container px-xl-5" data-aos="fade-up" data-aos-delay="200">
+
+              <div class="faq-item faq-active">
+
+                <h3><span>01</span>Double Marinated Grill Chicken</h3>
+                <div class="faq-content">
+                  <p>An expert in Grill, barbeque-style, tandoori, Indian & Chinese Cuisine since 1998, Barbequeen Restaurant has been the go-to place for family and friends for dine-in, takeaway, delivery, and online-delivery for foodies</p></div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3><span>02</span>Special various soup</h3>
+                <div class="faq-content">
+                  <p>Enjoy the goodness of our soups menu, crafted with fresh incredients and flavours tha will warm your soul. From creamy bisques to hearty broths, we have something for every palate. </p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3><span>03</span>Special Indian Breads receipes</h3>
+                <div class="faq-content">
+                  <p>Indulge in the rich flavours of our indian breads menu. From classic naan to stuffed parathas , Each bread is made fresh and served hot for the perfect accompaniment to any meal.</p></div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-5 order-1 order-lg-2 why-us-img">
+            <img src="assets/img/plate.png" width="100%" class="img-fluid" alt="" data-aos="zoom-in" data-aos-delay="100">
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Why Us Section -->
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+
+          <div class="col-lg-6 d-flex align-items-center">
+            <img src="assets/img/mandi varieties.jpg"  class="img-fluid" alt="">
+          </div>
+
+          <div class="col-lg-6 pt-4 pt-lg-0 content">
+
+            <h3>Mandi varieties</h3>
+            <p class="fst-italic">
+We are excited to introduce our new menu that is Mandi Briyani. It's a mix of many flavors that will make your mouth water. </p>
+
+            <div class="skills-content skills-animation">
+
+              <div class="progress">
+                <span class="skill"><span>Tandoori Mandi Quarter</span> <i class="val">100%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div><!-- End Skills Item -->
+
+              <div class="progress">
+                <span class="skill"><span>Al-Faham Mandi Full</span> <i class="val">90%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div><!-- End Skills Item -->
+
+              <div class="progress">
+                <span class="skill"><span>Tandoori Mandi Full</span> <i class="val">75%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div><!-- End Skills Item -->
+
+              <div class="progress">
+                <span class="skill"><span>Grill Mandi Full</span> <i class="val">55%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div><!-- End Skills Item -->
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Skills Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Services</h2>
+        <p>Barbequeen Restaurant is not only for delicious food We are always ready to party and celebration..</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-cake"></i></div>
+              <h4><a href="" class="stretched-link">Birthday Party</a></h4>
+              <p>Our Barbequeen restaurant offers a spacious and well-equipped party hall that can accommodate your guests for birthday parties, anniversary celebrations, and other events.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-globe-europe-africa"></i></div>
+              <h4><a href="" class="stretched-link">Barbequeen Express</a></h4>
+              <p>We started out with one truck, one hope and one aspiration on a rainy weekend in 2015. Chased out by club owners and cops, the support and small army of fans helped us grow, we scaled it back do to keep our service, quality and connection to our fans at a nice and even keel.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-chat-heart"></i></div>
+              <h4><a href="" class="stretched-link">Outdoor Catering</a></h4>
+              <p>An outdoor catering service by a group of experienced professionals to ensure your event goes without any hassle. We offer our services for myriad range of celebrations that is inclusive of wedding, reception, outdoor parties and festivities.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item position-relative">
+              <div class="icon"><i class="bi bi-brilliance"></i></div>
+              <h4><a href="" class="stretched-link">Events</a></h4>
+              <p>Set aside your concerns. Continually be around your families. Pick Barbequeen. Let us handle the fun and cuisine while you focus on making lifelong memories.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+
+    <!-- Work Process Section -->
+    <section id="work-process" class="work-process section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Work Process</h2>
+        <p>It is our promise to deliver top quality food and catering service to make your event a success.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-5">
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="steps-item">
+              <div class="steps-image">
+                <img src="assets/img/steps/step-1.jpg" alt="Step 1" class="img-fluid" loading="lazy">
+              </div>
+              <div class="steps-content">
+                <div class="steps-number">01</div>
+                <h3> Guest Reception &amp; Seating</h3>
+                <p>Barbequeen Restaurant offers a spacious and well-equipped party hall suitable for hosting events such as birthday parties and anniversary celebrations.</p>
+                <div class="steps-features">
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>Seating Plan Options</span>
+                  </div>
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>Decoration for Seating Area</span>
+                  </div>
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>Friendly Greeting</span>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Steps Item -->
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="steps-item">
+              <div class="steps-image">
+                <img src="assets/img/steps/step-2.jpg" alt="Step 2" class="img-fluid" loading="lazy">
+              </div>
+              <div class="steps-content">
+                <div class="steps-number">02</div>
+                <h3>Food &amp; Beverage Preparation</h3>
+                <p>Utilize standardized recipes to ensure consistency in taste, portion size, and presentation across all dishes</p>
+                <div class="steps-features">
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>Standardized Recipes</span>
+                  </div>
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>Sample Menu at Barbequeen Restaurant</span>
+                  </div>
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>Choose the Serving Style</span>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Steps Item -->
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="400">
+            <div class="steps-item">
+              <div class="steps-image">
+                <img src="assets/img/steps/step-3.avif" alt="Step 3" class="img-fluid" loading="lazy">
+              </div>
+              <div class="steps-content">
+                <div class="steps-number">03</div>
+                <h3> Farewell Preparation</h3>
+                <p>Planning a farewell event—whether for a colleague, student, teacher, or friend—requires a mix of emotional warmth, good organization, and thoughtful touches.</p>
+                <div class="steps-features">
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span> Guest List & Invitations</span>
+                  </div>
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>Music & Entertainment</span>
+                  </div>
+                  <div class="feature-item">
+                    <i class="bi bi-check-circle"></i>
+                    <span>Photography & Memories</span>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Steps Item -->
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Work Process Section -->
+
+    <!-- Call To Action Section -->
+    <section id="call-to-action" class="call-to-action section dark-background">
+
+      <img src="assets/img/bg/bg.jpg" alt="">
+
+      <div class="container">
+
+        <div class="row" data-aos="zoom-in" data-aos-delay="100">
+          <div class="col-xl-9 text-center text-xl-start">
+            <h3>Call To Action</h3>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+          </div>
+          <div class="col-xl-3 cta-btn-container text-center">
+            <a class="cta-btn align-middle" href="#">Call To Action</a>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Call To Action Section -->
+
+    <!-- Portfolio Section -->
+    <section id="menu" class="portfolio section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Menu</h2>
+        <p>It is our promise to deliver top quality food and catering service to make your event a success.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+            <li data-filter="*" class="filter-active">Chicken Briyani</li>
+            <li data-filter=".filter-app">mutton Briyani</li>
+            <li data-filter=".filter-product">Mixed Briyani</li>
+            <li data-filter=".filter-branding">Grill With Briyani</li>
+          </ul><!-- End Portfolio Filters -->
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="assets/img/portfolio/briyani 1.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Chicken Briyani</h4>
+                <p>lovely and yummy</p>
+                <a href="assets/img/portfolio/menu2.jpg" title="App 1" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="assets/img/portfolio/grill3.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Grill Lollipop</h4>
+                <p>its yummy food</p>
+                <a href="assets/img/portfolio/grill1.jpg" title="Product 1" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="assets/img/portfolio/grill.avif" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Grill</h4>
+                <p>its yummy food</p>
+                <a href="assets/img/portfolio/menu6.jpg" title="Branding 1" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="assets/img/portfolio/chicken briyani.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Grill Lollipop</h4>
+                <p>its yummy food</p>
+                <a href="assets/img/portfolio/mutton briyani.jpg" title="App 2" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="assets/img/portfolio/hydrabad priyani.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Grill Lollipop</h4>
+                <p>its yummy food</p>
+                <a href="assets/img/portfolio/grill.avif" title="Product 2" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="assets/img/portfolio/grill3.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Grill Lollipop</h4>
+                <p>its yummy food</p>
+                <a href="assets/img/portfolio/portfolio3.jpg" title="Branding 2" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="assets/img/portfolio/ambur chicken briyani.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Grill Lollipop</h4>
+                <p>its yummy food</p>
+                <a href="assets/img/portfolio/portfolio7.jpg" title="App 3" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="assets/img/portfolio/dum briyani.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Grill Lollipop</h4>
+                <p>its yummy food</p>
+                <a href="assets/img/portfolio/portfolio8.jpg" title="Product 3" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3dpN8ZEc5JCZ37e2GpqSRDwApe2TQi4q_Rg&s" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>Grill Lollipop</h4>
+                <p>its yummy food</p>
+                <a href="assets/img/portfolio/mutton briyani.jpg" title="Branding 2" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+          </div><!-- End Portfolio Container -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Section -->
+
+    <!-- Team Section -->
+    <section id="team" class="team section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Team</h2>
+        <p>Barbeque Queen's signature feature is the "over the table barbeque" live grills, allowing guests to grill their own food. </p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="assets/img/person/person4.jpg" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>Walter White</h4>
+                <span>Kitchen Team</span>
+                <p>Supervises kitchen staff, ensures recipe consistency and hygiene</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""> <i class="bi bi-linkedin"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="assets/img/person/person2.jpg" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>Sarah Jhonson</h4>
+                <span>Service Team</span>
+                <p>Handles dine-in guests, feedback, and table turnaround</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""> <i class="bi bi-linkedin"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="assets/img/portfolio/delivery.jpg" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>William Anderson</h4>
+                <span>Delivery & Logistics</span>
+                <p>Manages third-party apps & in-house delivery</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""> <i class="bi bi-linkedin"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="assets/img/person/person1.jpg" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>Amanda Jepson</h4>
+                <span>Marketing & Admin</span>
+                <p>Handles social media, offers, partnerships</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""> <i class="bi bi-linkedin"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Team Section -->
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Pricing</h2>
+        <p>cooked with fragrant basmati rice and Priyani spices,Premium mutton pieces cooked to perfection in dum style</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+            <div class="pricing-item">
+              <h3>Queen’s Mini Meal</h3>
+              <h4><sup>$</sup>₹199<span> /week</span></h4>
+              <ul>
+                <li><i class="bi bi-check"></i> <span>For light eaters or quick lunches</span></li>
+                <li><i class="bi bi-check"></i> <span>1 Regular Veg/Chicken Biryani</span></li>
+                <li><i class="bi bi-check"></i> <span>Raita + Gulab Jamun</span></li>
+                <li class="na"><i class="bi bi-x"></i> <span>1 Soft Drink (200 ml)</span></li>
+                <li class="na"><i class="bi bi-x"></i> <span>Available 5 days a week (Mon–Fri)</span></li>
+              </ul>
+              <a href="#" class="buy-btn">Buy Now</a>
+            </div>
+          </div><!-- End Pricing Item -->
+
+          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+            <div class="pricing-item featured">
+              <h3>Queen’s Royal Combo</h3>
+              <h4><sup>$</sup>₹299<span> / week</span></h4>
+              <ul>
+                <li><i class="bi bi-check"></i> <span>Perfect balance of flavor & fullness</span></li>
+                <li><i class="bi bi-check"></i> <span>Choice of Chicken or Paneer Biryani</span></li>
+                <li><i class="bi bi-check"></i> <span>1 Starter (Chicken 65 / Veg Seekh)</span></li>
+                <li><i class="bi bi-check"></i> <span>Raita + Dessert</span></li>
+                <li><i class="bi bi-check"></i> <span>Available all 7 days</span></li>
+              </ul>
+              <a href="#" class="buy-btn">Buy Now</a>
+            </div>
+          </div><!-- End Pricing Item -->
+
+          <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="300">
+            <div class="pricing-item">
+              <h3>Queen’s Grand Feast </h3>
+              <h4><sup>$</sup>₹449<span> / week</span></h4>
+              <ul>
+                <li><i class="bi bi-check"></i> <span>For true biryani lovers & weekend indulgence</span></li>
+                <li><i class="bi bi-check"></i> <span>Mutton/Chicken Dum Biryani (Large)</span></li>
+                <li><i class="bi bi-check"></i> <span>1 Starter + 1 Dessert + Beverage</span></li>
+                <li><i class="bi bi-check"></i> <span>Free Add-ons (Extra Raita & Gravy)</span></li>
+                <li><i class="bi bi-check"></i> <span>Includes Chef’s Surprise (Only on weekends!)</span></li>
+              </ul>
+              <a href="#" class="buy-btn">Buy Now</a>
+            </div>
+          </div><!-- End Pricing Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Pricing Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Testimonials</h2>
+        <p>Our team regularly orders the mini meal plans — affordable, tasty, and always on time. We love Barbee Queen</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/person/association mem..jpg" class="testimonial-img" alt="">
+                <h3> Rohit S</h3>
+                <h4>The best biryani in town</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Barbee Queen’s Mutton Biryani is hands-down the most flavorful I’ve ever had. The meat was tender, the rice aromatic, and the spice level just perfect. I keep coming back every weekend</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/person/owner.jpg" class="testimonial-img" alt="">
+                <h3>Arjun K</h3>
+                <h4>Feels like homemade, but better</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Tried their Chicken Biryani meal combo and was blown away. Great portion size, delicious dessert, and super quick delivery</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/person/manager.jpg" class="testimonial-img" alt="">
+                <h3>Nisha R</h3>
+                <h4>Royal taste, royal treatment</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>I ordered the Queen’s Grand Feast for a family dinner and it was a hit! The biryani was rich and flavorful, and the starters were cooked to perfection</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/person/hosted.jpg" class="testimonial-img" alt="">
+                <h3>Priya M</h3>
+                <h4>Perfect for office lunches</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Even after ordering multiple times via Swiggy and Zomato, the food quality is consistently excellent. Kudos to the team</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/person/cheff.jpg" class="testimonial-img" alt="">
+                <h3>Aakash D</h3>
+                <h4>Fast delivery & consistent quality</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Our team regularly orders the mini meal plans — affordable, tasty, and always on time. We love Barbee Queen</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- Faq 2 Section -->
+    <section id="faq-2" class="faq-2 section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Frequently Asked Questions</h2>
+        <p>Would you like this turned into a web-ready FAQ section, PDF, or interactive WhatsApp</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row justify-content-center">
+
+          <div class="col-lg-10">
+
+            <div class="faq-container">
+
+              <div class="faq-item faq-active" data-aos="fade-up" data-aos-delay="200">
+                <i class="faq-icon bi bi-question-circle"></i>
+                <h3>What makes Barbee Queen Biryani special??</h3>
+                <div class="faq-content">We blend traditional recipes with premium spices, slow-cooked meats, and aromatic basmati rice to give you authentic, flavorful biryani—every single time.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                <i class="faq-icon bi bi-question-circle"></i>
+                <h3>Do you offer vegetarian options?</h3>
+                <div class="faq-content">
+                  <p>Yes! We offer delicious vegetarian options like Paneer Tikka Biryani and Veg Dum Biryani, crafted with the same care and flavor.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                <i class="faq-icon bi bi-question-circle"></i>
+                <h3> Do you deliver?</h3>
+                <div class="faq-content">
+                  <p>Absolutely! We deliver through major platforms like Swiggy, Zomato, and also take direct orders via phone or WhatsApp for nearby locations.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+                <i class="faq-icon bi bi-question-circle"></i>
+                <h3>Do you have family packs or catering options?</h3>
+                <div class="faq-content">
+                  <p>Yes! We offer family packs, party trays, and bulk catering for events. Contact us directly to customize your order.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item" data-aos="fade-up" data-aos-delay="600">
+                <i class="faq-icon bi bi-question-circle"></i>
+                <h3>What safety and hygiene measures do you follow?</h3>
+                <div class="faq-content">
+                  <p>Our kitchen follows FSSAI guidelines, and all staff are trained in food safety and hygiene. Regular temperature checks and sanitization are strictly maintained.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Faq 2 Section -->
+
+    <!-- Subscribe Section -->
+    <section id="subscribe" class="subscribe section">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4 justify-content-between align-items-center">
+          <div class="col-lg-6">
+            <div class="cta-content" data-aos="fade-up" data-aos-delay="200">
+              <h2>Subscribe to our newsletter</h2>
+              <p>Get exclusive updates on: New menu launches, Special discounts & deals, Free delivery offers, Surprise gifts & loyalty rewards,Join our biryani-loving community and never miss a flavorful moment! Enter your email below to subscribe...</p>
+              <form action="forms/newsletter.php" method="post" class="php-email-form cta-form" data-aos="fade-up" data-aos-delay="300">
+                <div class="input-group mb-3">
+                  <input type="email" class="form-control" placeholder="Email address..." aria-label="Email address" aria-describedby="button-subscribe">
+                  <button class="btn btn-primary" type="submit" id="button-subscribe">Subscribe</button>
+                </div>
+                <div class="loading">Loading</div>
+                <div class="error-message"></div>
+                <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+              </form>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="cta-image" data-aos="zoom-out" data-aos-delay="200">
+              <img src="assets/img/person/advertisement.jpg" width="100%" alt="" class="img-fluid">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Subscribe Section -->
+
+    <!-- Recent Blog Postst Section -->
+    <section id="recent-blog-postst" class="recent-blog-postst section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Recent Blog Posts</h2>
+        <p> we serve tradition, love, and royalty in every bite, we’ve perfected the art of biryani</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-5">
+
+          <div class="col-xl-4 col-md-6">
+            <div class="post-item position-relative h-100" data-aos="fade-up" data-aos-delay="100">
+
+              <div class="post-img position-relative overflow-hidden">
+                <img src="assets/img/person/blockpost1.jpg" width=100% class="img-fluid" alt="">
+                <span class="post-date">December 12</span>
+              </div>
+
+              <div class="post-content d-flex flex-column">
+
+                <h3 class="post-title">What Makes Barbee Queen Biryani Unique</h3>
+
+                <div class="meta d-flex align-items-center">
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-person"></i> <span class="ps-2">Authentic spices</span>
+                  </div>
+                  <span class="px-3 text-black-50">/</span>
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-folder2"></i> <span class="ps-2">Secret marinades & hand-ground masalas</span>
+                  </div>
+                </div>
+
+                <hr>
+
+                <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i class="bi bi-arrow-right"></i></a>
+
+              </div>
+
+            </div>
+          </div><!-- End post item -->
+
+          <div class="col-xl-4 col-md-6">
+            <div class="post-item position-relative h-100" data-aos="fade-up" data-aos-delay="200">
+
+              <div class="post-img position-relative overflow-hidden">
+                <img src="assets/img/person/blogpost2.jpg" width="100%" class="img-fluid" alt="">
+                <span class="post-date">July 17</span>
+              </div>
+
+              <div class="post-content d-flex flex-column">
+
+                <h3 class="post-title">Our Signature Dishes</h3>
+
+                <div class="meta d-flex align-items-center">
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-person"></i> <span class="ps-2">Queen’s Grand Feast Combo</span>
+                  </div>
+                  <span class="px-3 text-black-50">/</span>
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-folder2"></i> <span class="ps-2">Paneer Tikka Biryani</span>
+                  </div>
+                </div>
+
+                <hr>
+
+                <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i class="bi bi-arrow-right"></i></a>
+
+              </div>
+
+            </div>
+          </div><!-- End post item -->
+
+          <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="post-item position-relative h-100">
+
+              <div class="post-img position-relative overflow-hidden">
+                <img src="assets/img/person/blogpost3.jpg" width="100%" class="img-fluid" alt="">
+                <span class="post-date">September 05</span>
+              </div>
+
+              <div class="post-content d-flex flex-column">
+
+                <h3 class="post-title">More Than Just Dine-In</h3>
+
+                <div class="meta d-flex align-items-center">
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-person"></i> <span class="ps-2">Fast delivery</span>
+                  </div>
+                  <span class="px-3 text-black-50">/</span>
+                  <div class="d-flex align-items-center">
+                    <i class="bi bi-folder2"></i> <span class="ps-2">Bulk catering</span>
+                  </div>
+                </div>
+
+                <hr>
+
+                <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i class="bi bi-arrow-right"></i></a>
+
+              </div>
+
+            </div>
+          </div><!-- End post item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Recent Blog Postst Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>We’d love to hear from you! Whether it’s a question, a catering request, or just to say you loved the biryani – we’re here for you.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-5">
+
+            <div class="info-wrap">
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
+                <i class="bi bi-geo-alt flex-shrink-0"></i>
+                <div>
+                  <h3>Address</h3>
+                  <p>Hotel Metro Park Inn, 1000, Raja St, Town Hall, Coimbatore, Tamil Nadu 641001</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+                <i class="bi bi-telephone flex-shrink-0"></i>
+                <div>
+                  <h3>Call Us</h3>
+                  <p>+91 8569 67893 99</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+                <i class="bi bi-envelope flex-shrink-0"></i>
+                <div>
+                  <h3>Email Us</h3>
+                  <p>barbeequeen@gmail.com</p>
+                </div>
+              </div><!-- End Info Item -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d7991198.858698204!2d79.1982931!3d12.0467846!3m2!1i1024!2i768!4f13.1!2m1!1sbarbie%20queen%20restaurant%20bangalore!5e0!3m2!1sen!2sin!4v1748967791464!5m2!1sen!2sin" width="400" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>         </div>
+          </div>
+
+          <div class="col-lg-7">
+            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <label for="name-field" class="pb-2">Your Name</label>
+                  <input type="text" name="name" id="name-field" class="form-control" required="">
+                </div>
+
+                <div class="col-md-6">
+                  <label for="email-field" class="pb-2">Your Email</label>
+                  <input type="email" class="form-control" name="email" id="email-field" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <label for="subject-field" class="pb-2">Subject</label>
+                  <input type="text" class="form-control" name="subject" id="subject-field" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <label for="message-field" class="pb-2">Message</label>
+                  <textarea class="form-control" name="message" rows="10" id="message-field" required=""></textarea>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your message has been sent. Thank you!</div>
+
+                  <button type="submit">Send Message</button>
+                </div>
+
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="footer-newsletter">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-6">
+            <h4>Join Our Newsletter</h4>
+            <p>Subscribe to our newsletter and receive the latest news about our products and services!</p>
+            <form action="forms/newsletter.php" method="post" class="php-email-form">
+              <div class="newsletter-form"><input type="email" name="email"><input type="submit" value="Subscribe"></div>
+              <div class="loading">Loading</div>
+              <div class="error-message"></div>
+              <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="d-flex align-items-center">
+            <span class="sitename">Barbee</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>Hotel Metro Park Inn, 1000, Raja St, Town Hall, Coimbatore,</p>
+            <p>Tamil Nadu 641001</p>
+            <p class="mt-3"><strong>Phone:</strong> <span>+91 8569 67893 99</span></p>
+            <p><strong>Email:</strong> <span>barbeequeen@gmail.com</span></p>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Home</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">About us</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Services</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Terms of service</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Outdoor Catering</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Barbequeen Express</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Events and Fun Activities</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">Party celebration</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h4>Follow Us</h4>
+          <p>Stay connected with Barbequeen Restaurant for the latest updates, mouth-watering offers, live events, and exclusive behind-the-scenes moments.</p>
+          <div class="social-links d-flex">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Barbree</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://bootstrapmade.com/">Girija</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
